@@ -4,152 +4,146 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Portfolio de Daniel ZO'O</title>
-    <meta name="description" content="Portfolio personnel de Daniel ZO'O, Designer Graphic et UX/UI spécialisé dans les identités visuelles et l'image des particuliers et entreprises." />
+    <meta
+      name="description"
+      content="Portfolio personnel de Daniel ZO'O, designer graphique et UX/UI spécialisé dans l'identité visuelle, le branding et les expériences numériques."
+    />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <header>
-      <a href="#accueil" class="logo">Daniel ZO'O</a>
-      <nav aria-label="Navigation principale">
-        <ul>
-          <li><a href="#accueil">Accueil</a></li>
-          <li><a href="#projets">Projets</a></li>
-          <li><a href="#competences">Compétences</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
-    </header>
+    <div class="page-shell">
+      <header class="site-header">
+        <a href="#accueil" class="brand">Daniel ZO'O</a>
+        <nav class="site-nav" aria-label="Navigation principale">
+          <a href="#accueil">Accueil</a>
+          <a href="#projets">Projets</a>
+          <a href="#competences">Compétences</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </header>
 
-    <main id="accueil">
-      <section class="hero">
-        <img src="images/CEO.png" alt="Photo de profil CEO de Daniel ZO'O" class="hero-image" />
-        <h1>Bonjour, je suis Daniel ZO'O</h1>
-        <p>Designer Graphic et UX/UI spécialisé dans la conception des identités visuelles et de l’image des particuliers et des entreprises.</p>
-        <a href="#projets" class="btn">Voir mes projets</a>
-      </section>
-
-      <section id="projets" aria-labelledby="titre-projets">
-        <h2 id="titre-projets">Projets</h2>
-        <div class="projects-grid">
-          <article>
-            <img src="images/BRAND.png" alt="Projet d’identité visuelle BRAND" class="project-image" />
-            <h3>Identité visuelle de marque</h3>
-            <p>Création de logos, palettes chromatiques et direction artistique cohérente pour des marques ambitieuses.</p>
-          </article>
-          <article>
-            <img src="images/Consecration2.png" alt="Projet UX/UI Consecration" class="project-image" />
-            <h3>Expériences UX/UI</h3>
-            <p>Conception d’interfaces intuitives et élégantes, centrées sur l’utilisabilité et l’impact visuel.</p>
-          </article>
-          <article>
-            <img src="images/LOGO BTP.png" alt="Projet logo BTP" class="project-image" />
-            <h3>Direction artistique et branding</h3>
-            <p>Développement d’identité visuelle pour entreprises du secteur BTP, avec une image claire et moderne.</p>
-          </article>
-        </div>
-      </section>
-
-      <section id="competences" aria-labelledby="titre-competences">
-        <h2 id="titre-competences">Compétences</h2>
-        <ul>
-          <li>Identité visuelle et branding</li>
-          <li>UX/UI Design et wireframes</li>
-          <li>Direction artistique et création d’images</li>
-        </ul>
-      </section>
-
-      <section id="contact" aria-labelledby="titre-contact">
-        <h2 id="titre-contact">Contact</h2>
-        <p>Vous pouvez me contacter à <a href="mailto:danielabriel95@email.com">danielabriel95@email.com</a> ou envoyer un message via ce formulaire.</p>
-        <form id="contact-form" novalidate>
-          <div class="field-group">
-            <label for="name">Nom <span aria-hidden="true">*</span></label>
-            <input type="text" id="name" name="name" required />
+      <main>
+        <section id="accueil" class="section hero">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Designer graphique &amp; UX/UI</p>
+            <h1>Je conçois des expériences visuelles claires, modernes et mémorables.</h1>
+            <p>
+              Je transforme les idées en identités fortes, interfaces élégantes et
+              expériences numériques cohérentes pour les particuliers et les entreprises.
+            </p>
+            <div class="hero-actions">
+              <a href="#projets" class="btn btn-primary">Voir les projets</a>
+              <a href="#contact" class="btn btn-secondary">Travaillons ensemble</a>
+            </div>
+            <ul class="highlights" aria-label="Domaines d'expertise">
+              <li>Branding</li>
+              <li>UX/UI</li>
+              <li>Direction artistique</li>
+            </ul>
           </div>
-          <div class="field-group">
-            <label for="email">Email <span aria-hidden="true">*</span></label>
-            <input type="email" id="email" name="email" required />
+
+          <div class="hero-visual reveal">
+            <div class="hero-card">
+              <img src="images/CEO.png" alt="Portrait de Daniel ZO'O" />
+              <div class="hero-card__content">
+                <h2>Disponible pour des projets de branding et de digital</h2>
+                <p>Des visuels sobres, impactants et pensés pour raconter une histoire forte.</p>
+              </div>
+            </div>
           </div>
-          <div class="field-group">
-            <label for="message">Message <span aria-hidden="true">*</span></label>
-            <textarea id="message" name="message" rows="5" required></textarea>
+        </section>
+
+        <section id="projets" class="section" aria-labelledby="titre-projets">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Sélection de projets</p>
+            <h2 id="titre-projets">Des identités et interfaces pensées pour marquer les esprits.</h2>
           </div>
-          <div id="form-feedback" class="form-feedback" aria-live="polite"></div>
-          <button type="submit" class="btn">Envoyer</button>
-        </form>
-      </section>
-    </main>
 
-    <footer>
-      <p>© 2026 Daniel ZO'O — Tous droits réservés.</p>
-    </footer>
+          <div class="projects-grid">
+            <article class="project-card reveal">
+              <img src="images/BRAND.png" alt="Projet d'identité visuelle de marque BRAND" />
+              <div class="project-body">
+                <h3>Identité visuelle de marque</h3>
+                <p>Création de logos, palettes chromatiques et direction artistique cohérente.</p>
+              </div>
+            </article>
 
-    <script>
-      const form = document.getElementById('contact-form');
-      const feedback = document.getElementById('form-feedback');
-      const inputs = Array.from(form.querySelectorAll('input, textarea'));
-      const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            <article class="project-card reveal">
+              <img src="images/Consecration2.png" alt="Projet UX/UI Consecration" />
+              <div class="project-body">
+                <h3>Expériences UX/UI</h3>
+                <p>Conception d'interfaces intuitives, élégantes et centrées sur l'utilisabilité.</p>
+              </div>
+            </article>
 
-      const clearErrors = () => {
-        feedback.textContent = '';
-        feedback.className = 'form-feedback';
-        inputs.forEach((input) => input.classList.remove('invalid'));
-      };
+            <article class="project-card reveal">
+              <img src="images/LOGO BTP.png" alt="Projet de branding et logo pour le secteur BTP" />
+              <div class="project-body">
+                <h3>Branding &amp; direction artistique</h3>
+                <p>Développement d'identités fortes pour des entreprises qui veulent une image moderne.</p>
+              </div>
+            </article>
+          </div>
+        </section>
 
-      const showError = (input, message) => {
-        input.classList.add('invalid');
-        const errorText = document.createElement('p');
-        errorText.textContent = message;
-        feedback.appendChild(errorText);
-        feedback.classList.add('error');
-      };
+        <section id="competences" class="section" aria-labelledby="titre-competences">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Compétences</p>
+            <h2 id="titre-competences">Un mélange de stratégie, de créativité et de précision.</h2>
+          </div>
 
-      form.addEventListener('submit', (event) => {
-        event.preventDefault();
-        clearErrors();
+          <div class="skills-grid">
+            <div class="skill-card reveal">
+              <h3>Branding</h3>
+              <p>Identités visuelles cohérentes, logos, palettes et systèmes graphiques.</p>
+            </div>
+            <div class="skill-card reveal">
+              <h3>UX/UI</h3>
+              <p>Wireframes, maquettes et interfaces pensées pour une navigation fluide.</p>
+            </div>
+            <div class="skill-card reveal">
+              <h3>Création d'images</h3>
+              <p>Direction artistique raffinée pour des supports print, web et sociaux.</p>
+            </div>
+          </div>
+        </section>
 
-        const name = form.name.value.trim();
-        const email = form.email.value.trim();
-        const message = form.message.value.trim();
-        let hasError = false;
+        <section id="contact" class="section" aria-labelledby="titre-contact">
+          <div class="contact-card reveal">
+            <div class="contact-copy">
+              <p class="eyebrow">Contact</p>
+              <h2 id="titre-contact">Prêt à donner une nouvelle image à votre projet ?</h2>
+              <p>
+                Échangeons autour de votre vision et créons une identité visuelle qui vous ressemble.
+              </p>
+              <a class="contact-link" href="mailto:danielabriel95@email.com">danielabriel95@email.com</a>
+            </div>
 
-        if (!name) {
-          showError(form.name, 'Le nom est requis.');
-          hasError = true;
-        }
+            <form id="contact-form" novalidate>
+              <div class="field-group">
+                <label for="name">Nom <span aria-hidden="true">*</span></label>
+                <input type="text" id="name" name="name" required />
+              </div>
+              <div class="field-group">
+                <label for="email">Email <span aria-hidden="true">*</span></label>
+                <input type="email" id="email" name="email" required />
+              </div>
+              <div class="field-group">
+                <label for="message">Message <span aria-hidden="true">*</span></label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+              </div>
+              <div id="form-feedback" class="form-feedback" aria-live="polite"></div>
+              <button type="submit" class="btn btn-primary">Envoyer</button>
+            </form>
+          </div>
+        </section>
+      </main>
 
-        if (!email) {
-          showError(form.email, 'L’email est requis.');
-          hasError = true;
-        } else if (!emailPattern.test(email)) {
-          showError(form.email, 'Veuillez saisir une adresse email valide.');
-          hasError = true;
-        }
+      <footer>
+        <p>© 2026 Daniel ZO'O — Tous droits réservés.</p>
+      </footer>
+    </div>
 
-        if (!message) {
-          showError(form.message, 'Le message est requis.');
-          hasError = true;
-        }
-
-        if (hasError) {
-          feedback.focus();
-          return;
-        }
-
-        feedback.textContent = 'Merci ! Votre message a bien été envoyé.';
-        feedback.classList.add('success');
-        form.reset();
-      });
-
-      inputs.forEach((input) => {
-        input.addEventListener('input', () => {
-          input.classList.remove('invalid');
-          if (feedback.classList.contains('error')) {
-            feedback.textContent = '';
-            feedback.className = 'form-feedback';
-          }
-        });
-      });
-    </script>
+    <script src="script.js"></script>
   </body>
 </html>
